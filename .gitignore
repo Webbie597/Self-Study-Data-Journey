@@ -1,0 +1,37 @@
+# IDE and system files
+.vscode/
+.idea/
+.DS_Store
+*.swp
+*.swo
+
+# Gemini CLI temp files
+.gemini/
+
+# Environment variables
+.env
+.env.*
+secrets.toml
+
+# Data files
+*.csv
+*.json
+*.sql
+*.db
+*.sqlite
+*.parquet
+
+# Python virtual environments
+venv/
+.venv/
+env/
+.env/
+__pycache__/
+*.pyc
+
+# Node.js dependencies
+node_modules/
+npm-debug.log
+yarn-error.log
+package-lock.json
+yarn.lock
