@@ -16,7 +16,6 @@ secrets.toml
 # Data files
 *.csv
 *.json
-*.sql
 *.db
 *.sqlite
 *.parquet
